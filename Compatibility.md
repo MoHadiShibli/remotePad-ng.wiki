@@ -23,6 +23,7 @@ ID, and whether it worked with guests, with PS4 users, or not at all.
 | WRC Generations | CUSA33609 |
 | The Last of Us Remastered | CUSA00556 |
 | The Last of Us Part II | CUSA10249 |
+| Tricky Towers (RemotePad NG 1.0.1 or later) | CUSA05198 |
 | Uncharted 4 | CUSA00917 |
 
 ## Works with real PS4 users

@@ -1,8 +1,9 @@
 # RemotePad NG
 
-RemotePad NG turns your phone, tablet or computer into a PS4 controller. It's a plugin for jailbroken PS4s
-running [GoldHEN](https://github.com/GoldHEN/GoldHEN). It adds up to four virtual DualShock 4 controllers, so
-you and your friends can play local multiplayer games without buying more DualShocks.
+RemotePad NG lets you play your PS4 with the controllers you already have: Xbox, DualSense, Switch Pro and
+most others. Your phone, tablet or keyboard can be a controller too. It's a plugin for jailbroken PS4s running
+[GoldHEN](https://github.com/GoldHEN/GoldHEN). It adds up to four extra DualShock 4 controllers, so you and
+your friends can play local multiplayer games without buying more DualShocks.
 
 ![The controller on a phone](https://raw.githubusercontent.com/MoHadiShibli/remotePad-ng/main/docs/images/controller.png)
 

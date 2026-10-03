@@ -34,6 +34,8 @@ plugin runs again.
    [Players and PS4 Users](Players-and-PS4-Users).
 4. **"No free player slot"**: the game already has its maximum number of players. Disconnect a controller on
    the PS4, or turn off pads you don't use.
+5. **The game says "Sign in" for your pad**: update to RemotePad NG 1.0.1 or later. Some games made with
+   Unity, like Tricky Towers, need it.
 
 ## A game crashes
 
